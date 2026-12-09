@@ -174,6 +174,21 @@
       "SW_Version": "3.8.35",
       "HW_Revision": "3.x.x",
       "REL_Type": "official"
+    },
+    {
+      "SW_Version": "3.8.36",
+      "HW_Revision": "3.x.x",
+      "REL_Type": "official"
+    },
+    {
+      "SW_Version": "3.8.37",
+      "HW_Revision": "3.x.x",
+      "REL_Type": "official"
+    },
+    {
+      "SW_Version": "3.8.38",
+      "HW_Revision": "3.x.x",
+      "REL_Type": "official"
     }
   ]
 }
